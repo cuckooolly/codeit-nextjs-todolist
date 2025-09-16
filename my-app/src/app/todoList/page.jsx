@@ -38,7 +38,7 @@ export default function todoListPage() {
                 <button className="border-2" onClick={toggleIsCompleted}>{todo.isCompleted == true ? "완료" : "미완료"}</button>
             )}
 
-            <p>Other components will be implemented...</p>
+            <p>Other components will be implemented... </p>
         </>
     );
 }
