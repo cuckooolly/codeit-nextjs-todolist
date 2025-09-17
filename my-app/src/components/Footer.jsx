@@ -1,9 +1,7 @@
-export default function FOOTER() {
+export default function Footer() {
     return (
-      <>
-          <footer>
-              <p>All right reversed. 2025.</p>
-          </footer>
-      </>
+        <>
+            <footer>This is test pages.</footer>
+        </>
     );
 }

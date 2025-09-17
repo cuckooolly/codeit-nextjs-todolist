@@ -1,17 +1,18 @@
-import Link from "next/link";
+import React from "react";
+import Link from 'next/link';
 
-export default function HEADER() {
+export default function Header () {
     return (
-      <>
-          <header>
-              <div className="flex justify-between">
-                  <Link href="/">HOME</Link>
-                  <nav className="p-2">
-                      <Link href="todoList">TODO_LIST</Link>
-                      <Link href="newTodo">NEW_TODO</Link>
-                  </nav>
-              </div>
-          </header>
-      </>
+        <>
+            <header>
+                <div className='flex justify-between'>
+                    <Link href='/'>Home</Link>
+                    <nav>
+                        <Link href='todolist'>TodoList</Link>
+                        <Link href='newtodo'>NewTodo</Link>
+                    </nav>
+                </div>
+            </header>
+        </>
     );
 }
